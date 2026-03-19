@@ -1,4 +1,4 @@
-import SkillsPage from "@/app/components/SkillsPage";
+import SkillsSection from "@/app/components/SkillsSection";
 
 export const metadata = {
   title: "Skills & Technologies - Ajit Pillai",
@@ -7,5 +7,5 @@ export const metadata = {
 };
 
 export default function SkillsPageRoute() {
-  return <SkillsPage />;
+  return <SkillsSection />;
 }
