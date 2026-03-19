@@ -6,6 +6,7 @@ import {
   Brain,
   LayoutTemplate,
   Server,
+  LucideIcon,
 } from "lucide-react";
 
 export interface Skill {
@@ -18,7 +19,7 @@ export interface SkillCategory {
   id: string;
   title: string;
   description: string;
-  icon: React.ReactNode;
+  icon: LucideIcon;
   color: {
     bg: string;
     border: string;
