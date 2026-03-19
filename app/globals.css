@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- GLOBAL FULLSCREEN FIX ---------- */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* Remove page scrollbars */
+  background-color: #020617; /* optional dark bg (same as slate-950) */
+}
+
+/* ---------- HIDE SCROLLBARS (UTILITY CLASS) ---------- */
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE & Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+/* Optional: smooth scrolling improvements */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Orbit animation for project tech-stack ring */
+@keyframes orbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes orbit-reverse {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-360deg); }
+}
+
+.orbit {
+  animation: orbit 16s linear infinite;
+  transform-origin: 50% 50%;
+}
+.orbit-item .icon-inner {
+  /* counter-rotate so icon stays upright */
+  animation: orbit-reverse 16s linear infinite;
+  transform-origin: 50% 50%;
+}
+
+.orbit:hover { animation-play-state: paused; }
+
+/* small aesthetic for ring */
+.orbit-ring {
+  border: 2px solid rgba(148,163,184,0.18);
+  border-radius: 50%;
+}
+
+/* Floating animation for images */
+@keyframes floaty {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+.float { animation: floaty 6s ease-in-out infinite; }
